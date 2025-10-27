@@ -1,0 +1,8 @@
+c:\users\a\documents\visual studio 2013\Projects\StudentRegistrationForm\StudentRegistrationForm\bin\Debug\StudentRegistrationForm.exe.config
+c:\users\a\documents\visual studio 2013\Projects\StudentRegistrationForm\StudentRegistrationForm\bin\Debug\StudentRegistrationForm.exe
+c:\users\a\documents\visual studio 2013\Projects\StudentRegistrationForm\StudentRegistrationForm\bin\Debug\StudentRegistrationForm.pdb
+c:\users\a\documents\visual studio 2013\Projects\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.frmRegistration.resources
+c:\users\a\documents\visual studio 2013\Projects\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.Properties.Resources.resources
+c:\users\a\documents\visual studio 2013\Projects\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.csproj.GenerateResource.Cache
+c:\users\a\documents\visual studio 2013\Projects\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.exe
+c:\users\a\documents\visual studio 2013\Projects\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.pdb
